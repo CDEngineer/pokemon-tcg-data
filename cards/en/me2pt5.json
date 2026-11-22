@@ -527,7 +527,6 @@
     ],
     "evolvesFrom": "Bayleef",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -1177,7 +1176,6 @@
     ],
     "evolvesFrom": "Charmeleon",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -1696,7 +1694,6 @@
     ],
     "evolvesFrom": "Pignite",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -2397,7 +2394,6 @@
     ],
     "evolvesFrom": "Croconaw",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -2628,7 +2624,6 @@
     ],
     "evolvesFrom": "Snorunt",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -3466,7 +3461,6 @@
     ],
     "evolvesFrom": "Eelektrik",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -5147,7 +5141,6 @@
     ],
     "evolvesFrom": "Kirlia",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -6566,7 +6559,6 @@
     ],
     "evolvesFrom": "Riolu",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -6748,7 +6740,6 @@
       "Fighting"
     ],
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "abilities": [
@@ -7282,7 +7273,6 @@
     ],
     "evolvesFrom": "Haunter",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "abilities": [
@@ -7875,7 +7865,6 @@
     ],
     "evolvesFrom": "Scraggy",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "abilities": [
@@ -8916,7 +8905,6 @@
     ],
     "evolvesFrom": "Dragonair",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "abilities": [
@@ -10089,7 +10077,6 @@
       "Colorless"
     ],
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -13605,7 +13592,6 @@
       "Colorless"
     ],
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -13947,7 +13933,6 @@
     ],
     "evolvesFrom": "Snorunt",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -14014,7 +13999,6 @@
     ],
     "evolvesFrom": "Eelektrik",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -14082,7 +14066,6 @@
       "Psychic"
     ],
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "abilities": [
@@ -14145,7 +14128,6 @@
       "Fighting"
     ],
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "abilities": [
@@ -14210,7 +14192,6 @@
     ],
     "evolvesFrom": "Haunter",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "abilities": [
@@ -14275,7 +14256,6 @@
     ],
     "evolvesFrom": "Scraggy",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "abilities": [
@@ -14341,7 +14321,6 @@
     ],
     "evolvesFrom": "Dragonair",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "abilities": [
@@ -14401,7 +14380,6 @@
     ],
     "evolvesFrom": "Bayleef",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -14460,7 +14438,6 @@
     ],
     "evolvesFrom": "Pignite",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -14521,7 +14498,6 @@
     ],
     "evolvesFrom": "Croconaw",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -14581,7 +14557,6 @@
     ],
     "evolvesFrom": "Snorunt",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -14767,7 +14742,6 @@
     ],
     "evolvesFrom": "Eelektrik",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -15031,7 +15005,6 @@
       "Psychic"
     ],
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "abilities": [
@@ -15094,7 +15067,6 @@
       "Fighting"
     ],
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "abilities": [
@@ -15159,7 +15131,6 @@
     ],
     "evolvesFrom": "Haunter",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "abilities": [
@@ -15224,7 +15195,6 @@
     ],
     "evolvesFrom": "Scraggy",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "abilities": [
@@ -15549,7 +15519,6 @@
     ],
     "evolvesFrom": "Dragonair",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "abilities": [
@@ -15684,7 +15653,6 @@
     ],
     "evolvesFrom": "Charmeleon",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "attacks": [
@@ -15742,7 +15710,6 @@
     ],
     "evolvesFrom": "Dragonair",
     "rules": [
-      "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
       "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
     ],
     "abilities": [

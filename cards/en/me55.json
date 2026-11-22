@@ -36,6 +36,11 @@
     "nationalPokedexNumbers": [
       102
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-1/small",
@@ -94,6 +99,11 @@
     "nationalPokedexNumbers": [
       103
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-2/small",
@@ -147,6 +157,11 @@
     "nationalPokedexNumbers": [
       313
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-3/small",
@@ -198,6 +213,11 @@
     "nationalPokedexNumbers": [
       314
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-4/small",
@@ -254,6 +274,11 @@
     "nationalPokedexNumbers": [
       357
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-5/small",
@@ -305,6 +330,11 @@
     "nationalPokedexNumbers": [
       420
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-6/small",
@@ -358,6 +388,11 @@
     "nationalPokedexNumbers": [
       421
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-7/small",
@@ -411,6 +446,11 @@
     "nationalPokedexNumbers": [
       666
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-8/small",
@@ -455,6 +495,11 @@
     "nationalPokedexNumbers": [
       37
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-9/small",
@@ -499,6 +544,11 @@
     "nationalPokedexNumbers": [
       38
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-10/small",
@@ -552,6 +602,11 @@
     "nationalPokedexNumbers": [
       146
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-11/small",
@@ -607,6 +662,11 @@
     "nationalPokedexNumbers": [
       250
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-12/small",
@@ -659,6 +719,11 @@
     "nationalPokedexNumbers": [
       494
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-13/small",
@@ -715,6 +780,11 @@
     "nationalPokedexNumbers": [
       643
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-14/small",
@@ -774,6 +844,11 @@
     "nationalPokedexNumbers": [
       909
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-15/small",
@@ -827,6 +902,11 @@
     "nationalPokedexNumbers": [
       79
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-16/small",
@@ -882,6 +962,11 @@
     "nationalPokedexNumbers": [
       131
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-17/small",
@@ -934,6 +1019,11 @@
     "nationalPokedexNumbers": [
       144
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-18/small",
@@ -984,6 +1074,11 @@
     "nationalPokedexNumbers": [
       382
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-19/small",
@@ -1031,6 +1126,11 @@
     "nationalPokedexNumbers": [
       484
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-20/small",
@@ -1088,6 +1188,11 @@
     "nationalPokedexNumbers": [
       658
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-21/small",
@@ -1139,6 +1244,11 @@
     "nationalPokedexNumbers": [
       746
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-22/small",
@@ -1184,6 +1294,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-23/small",
@@ -1230,6 +1345,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-24/small",
@@ -1276,6 +1396,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-25/small",
@@ -1320,6 +1445,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-26/small",
@@ -1365,6 +1495,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-27/small",
@@ -1416,6 +1551,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-28/small",
@@ -1459,6 +1599,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-29/small",
@@ -1502,6 +1647,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-30/small",
@@ -1541,6 +1691,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-31/small",
@@ -1584,6 +1739,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-32/small",
@@ -1634,6 +1794,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-33/small",
@@ -1681,6 +1846,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-34/small",
@@ -1725,6 +1895,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-35/small",
@@ -1771,6 +1946,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-36/small",
@@ -1823,6 +2003,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-37/small",
@@ -1866,6 +2051,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-38/small",
@@ -1910,6 +2100,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-39/small",
@@ -1955,6 +2150,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-40/small",
@@ -2008,6 +2208,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-41/small",
@@ -2061,6 +2266,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-42/small",
@@ -2106,6 +2316,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-43/small",
@@ -2150,6 +2365,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-44/small",
@@ -2202,6 +2422,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-45/small",
@@ -2254,6 +2479,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-46/small",
@@ -2298,6 +2528,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-47/small",
@@ -2341,6 +2576,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-48/small",
@@ -2389,6 +2629,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-49/small",
@@ -2437,6 +2682,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-50/small",
@@ -2483,6 +2733,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-51/small",
@@ -2527,6 +2782,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-52/small",
@@ -2585,6 +2845,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-53/small",
@@ -2643,6 +2908,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-54/small",
@@ -2697,6 +2967,11 @@
     "nationalPokedexNumbers": [
       145
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-55/small",
@@ -2753,6 +3028,11 @@
     "nationalPokedexNumbers": [
       644
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-56/small",
@@ -2807,6 +3087,11 @@
     "nationalPokedexNumbers": [
       807
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-57/small",
@@ -2850,6 +3135,11 @@
     "nationalPokedexNumbers": [
       848
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-58/small",
@@ -2896,6 +3186,11 @@
     "nationalPokedexNumbers": [
       849
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-59/small",
@@ -2952,6 +3247,11 @@
     "nationalPokedexNumbers": [
       849
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-60/small",
@@ -3003,6 +3303,11 @@
     "nationalPokedexNumbers": [
       877
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-61/small",
@@ -3057,6 +3362,11 @@
     "nationalPokedexNumbers": [
       1008
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-62/small",
@@ -3118,6 +3428,11 @@
     "nationalPokedexNumbers": [
       150
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-63/small",
@@ -3184,6 +3499,11 @@
     "nationalPokedexNumbers": [
       150
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-64/small",
@@ -3235,6 +3555,11 @@
     "nationalPokedexNumbers": [
       151
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-65/small",
@@ -3292,6 +3617,11 @@
     "nationalPokedexNumbers": [
       151
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-66/small",
@@ -3336,6 +3666,11 @@
     "nationalPokedexNumbers": [
       183
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-67/small",
@@ -3384,6 +3719,11 @@
     "nationalPokedexNumbers": [
       184
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-68/small",
@@ -3445,6 +3785,11 @@
     "nationalPokedexNumbers": [
       196
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-69/small",
@@ -3501,6 +3846,11 @@
     "nationalPokedexNumbers": [
       196
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-70/small",
@@ -3553,6 +3903,11 @@
     "nationalPokedexNumbers": [
       700
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-71/small",
@@ -3604,6 +3959,11 @@
     "nationalPokedexNumbers": [
       201
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-72/small",
@@ -3654,6 +4014,11 @@
     "nationalPokedexNumbers": [
       425
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-73/small",
@@ -3715,6 +4080,11 @@
     "nationalPokedexNumbers": [
       488
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-74/small",
@@ -3768,6 +4138,11 @@
     "nationalPokedexNumbers": [
       609
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-75/small",
@@ -3822,6 +4197,11 @@
     "nationalPokedexNumbers": [
       716
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-76/small",
@@ -3873,6 +4253,11 @@
     "nationalPokedexNumbers": [
       764
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-77/small",
@@ -3922,6 +4307,11 @@
     "nationalPokedexNumbers": [
       789
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-78/small",
@@ -3975,6 +4365,11 @@
     "nationalPokedexNumbers": [
       790
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-79/small",
@@ -4037,6 +4432,11 @@
     "nationalPokedexNumbers": [
       792
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-80/small",
@@ -4086,6 +4486,11 @@
     "nationalPokedexNumbers": [
       999
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-81/small",
@@ -4137,6 +4542,11 @@
     "nationalPokedexNumbers": [
       383
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-82/small",
@@ -4185,6 +4595,11 @@
     "nationalPokedexNumbers": [
       448
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-83/small",
@@ -4243,6 +4658,11 @@
     "nationalPokedexNumbers": [
       537
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-84/small",
@@ -4298,6 +4718,11 @@
     "nationalPokedexNumbers": [
       745
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-85/small",
@@ -4354,6 +4779,11 @@
     "nationalPokedexNumbers": [
       1007
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-86/small",
@@ -4405,6 +4835,11 @@
     "nationalPokedexNumbers": [
       29
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-87/small",
@@ -4458,6 +4893,11 @@
     "nationalPokedexNumbers": [
       30
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-88/small",
@@ -4500,6 +4940,11 @@
     "nationalPokedexNumbers": [
       52
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-89/small",
@@ -4557,6 +5002,11 @@
     "nationalPokedexNumbers": [
       94
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-90/small",
@@ -4612,6 +5062,11 @@
     "nationalPokedexNumbers": [
       197
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-91/small",
@@ -4663,6 +5118,11 @@
     "nationalPokedexNumbers": [
       197
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-92/small",
@@ -4713,6 +5173,11 @@
     "nationalPokedexNumbers": [
       198
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-93/small",
@@ -4766,6 +5231,11 @@
     "nationalPokedexNumbers": [
       559
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-94/small",
@@ -4810,6 +5280,11 @@
     "nationalPokedexNumbers": [
       570
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-95/small",
@@ -4862,6 +5337,11 @@
     "nationalPokedexNumbers": [
       571
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-96/small",
@@ -4915,6 +5395,11 @@
     "nationalPokedexNumbers": [
       633
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-97/small",
@@ -4969,6 +5454,11 @@
     "nationalPokedexNumbers": [
       634
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-98/small",
@@ -5023,6 +5513,11 @@
     "nationalPokedexNumbers": [
       635
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-99/small",
@@ -5081,6 +5576,11 @@
     "nationalPokedexNumbers": [
       717
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-100/small",
@@ -5140,6 +5640,11 @@
     "nationalPokedexNumbers": [
       52
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-101/small",
@@ -5204,6 +5709,11 @@
     "nationalPokedexNumbers": [
       385
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-102/small",
@@ -5264,6 +5774,11 @@
     "nationalPokedexNumbers": [
       483
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-103/small",
@@ -5326,6 +5841,11 @@
     "nationalPokedexNumbers": [
       598
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-104/small",
@@ -5388,6 +5908,11 @@
     "nationalPokedexNumbers": [
       791
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-105/small",
@@ -5450,6 +5975,11 @@
     "nationalPokedexNumbers": [
       888
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-106/small",
@@ -5512,6 +6042,11 @@
     "nationalPokedexNumbers": [
       889
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-107/small",
@@ -5572,6 +6107,11 @@
     "nationalPokedexNumbers": [
       1000
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-108/small",
@@ -5625,6 +6165,11 @@
     "nationalPokedexNumbers": [
       373
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-109/small",
@@ -5671,6 +6216,11 @@
     "nationalPokedexNumbers": [
       782
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-110/small",
@@ -5719,6 +6269,11 @@
     "nationalPokedexNumbers": [
       783
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-111/small",
@@ -5760,6 +6315,11 @@
     "nationalPokedexNumbers": [
       784
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-112/small",
@@ -5805,6 +6365,11 @@
     "nationalPokedexNumbers": [
       52
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-113/small",
@@ -5861,6 +6426,11 @@
     "nationalPokedexNumbers": [
       115
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-114/small",
@@ -5905,6 +6475,11 @@
     "nationalPokedexNumbers": [
       132
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-115/small",
@@ -5956,6 +6531,11 @@
     "nationalPokedexNumbers": [
       133
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-116/small",
@@ -6001,6 +6581,11 @@
     "nationalPokedexNumbers": [
       133
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-117/small",
@@ -6046,6 +6631,11 @@
     "nationalPokedexNumbers": [
       133
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-118/small",
@@ -6102,6 +6692,11 @@
     "nationalPokedexNumbers": [
       143
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-119/small",
@@ -6140,6 +6735,11 @@
     "nationalPokedexNumbers": [
       174
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-120/small",
@@ -6193,6 +6793,11 @@
     "nationalPokedexNumbers": [
       249
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-121/small",
@@ -6236,6 +6841,11 @@
     "nationalPokedexNumbers": [
       570
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-122/small",
@@ -6290,6 +6900,11 @@
     "nationalPokedexNumbers": [
       571
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-123/small",
@@ -6342,6 +6957,11 @@
     "nationalPokedexNumbers": [
       774
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-124/small",
@@ -6394,6 +7014,11 @@
     "nationalPokedexNumbers": [
       925
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-125/small",
@@ -6414,6 +7039,11 @@
     "number": "126",
     "artist": "Yuka Morii",
     "rarity": "Common",
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-126/small",
@@ -6434,6 +7064,11 @@
     "number": "127",
     "artist": "Yuka Morii",
     "rarity": "Common",
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "I",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-127/small",
@@ -6454,6 +7089,11 @@
     "number": "128",
     "artist": "Yuka Morii",
     "rarity": "Common",
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "I",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-128/small",
@@ -6512,6 +7152,11 @@
     "nationalPokedexNumbers": [
       103
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-129/small",
@@ -6565,6 +7210,11 @@
     "nationalPokedexNumbers": [
       146
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-130/small",
@@ -6620,6 +7270,11 @@
     "nationalPokedexNumbers": [
       131
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-131/small",
@@ -6672,6 +7327,11 @@
     "nationalPokedexNumbers": [
       144
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-132/small",
@@ -6726,6 +7386,11 @@
     "nationalPokedexNumbers": [
       145
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-133/small",
@@ -6782,6 +7447,11 @@
     "nationalPokedexNumbers": [
       849
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-134/small",
@@ -6833,6 +7503,11 @@
     "nationalPokedexNumbers": [
       877
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-135/small",
@@ -6883,6 +7558,11 @@
     "nationalPokedexNumbers": [
       425
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-136/small",
@@ -6936,6 +7616,11 @@
     "nationalPokedexNumbers": [
       609
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-137/small",
@@ -6991,6 +7676,11 @@
     "nationalPokedexNumbers": [
       745
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-138/small",
@@ -7033,6 +7723,11 @@
     "nationalPokedexNumbers": [
       52
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-139/small",
@@ -7086,6 +7781,11 @@
     "nationalPokedexNumbers": [
       559
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-140/small",
@@ -7145,6 +7845,11 @@
     "nationalPokedexNumbers": [
       52
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-141/small",
@@ -7205,6 +7910,11 @@
     "nationalPokedexNumbers": [
       1000
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-142/small",
@@ -7246,6 +7956,11 @@
     "nationalPokedexNumbers": [
       784
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-143/small",
@@ -7291,6 +8006,11 @@
     "nationalPokedexNumbers": [
       52
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-144/small",
@@ -7334,6 +8054,11 @@
     "nationalPokedexNumbers": [
       570
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-145/small",
@@ -7386,6 +8111,11 @@
     "nationalPokedexNumbers": [
       925
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-146/small",
@@ -7445,6 +8175,11 @@
     "nationalPokedexNumbers": [
       909
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-147/small",
@@ -7502,6 +8237,11 @@
     "nationalPokedexNumbers": [
       658
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-148/small",
@@ -7560,6 +8300,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-149/small",
@@ -7618,6 +8363,11 @@
     "nationalPokedexNumbers": [
       25
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-150/small",
@@ -7684,6 +8434,11 @@
     "nationalPokedexNumbers": [
       150
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-151/small",
@@ -7741,6 +8496,11 @@
     "nationalPokedexNumbers": [
       151
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-152/small",
@@ -7793,6 +8553,11 @@
     "nationalPokedexNumbers": [
       700
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-153/small",
@@ -7850,6 +8615,11 @@
     "nationalPokedexNumbers": [
       94
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-154/small",
@@ -7914,6 +8684,11 @@
     "nationalPokedexNumbers": [
       385
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-155/small",
@@ -7967,6 +8742,11 @@
     "nationalPokedexNumbers": [
       373
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-156/small",
@@ -8033,6 +8813,11 @@
     "nationalPokedexNumbers": [
       150
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-157/small",
@@ -8090,6 +8875,11 @@
     "nationalPokedexNumbers": [
       151
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-158/small",
@@ -8141,6 +8931,11 @@
     "nationalPokedexNumbers": [
       151
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-R/small",
@@ -8192,6 +8987,11 @@
     "nationalPokedexNumbers": [
       151
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-G/small",
@@ -8243,6 +9043,11 @@
     "nationalPokedexNumbers": [
       151
     ],
+    "legalities": {
+      "unlimited": "Legal",
+      "standard": "Legal",
+      "expanded": "Legal"
+    },
     "regulationMark": "J",
     "images": {
       "small": "https://images.scrydex.com/pokemon/me55-B/small",
